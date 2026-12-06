@@ -26,7 +26,7 @@
 
     let busy = false;
     async function init() {
-        if (busy) return;
+        if (busy || document.querySelector("[data-chaser-new]")) return;
         const path = location.pathname.replace(/\/$/, "").toLowerCase();
         const explicit = document.querySelector("[data-chaser-collection]");
         if (explicit?.dataset.ready) return;

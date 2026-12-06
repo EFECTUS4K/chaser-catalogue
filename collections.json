@@ -1,4 +1,245 @@
 {
+  "1000": {
+    "collection": "1000",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "1005",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/3bc5cfa2-32ed-4c29-9187-bf238fd63812/1005.jpg"
+      },
+      {
+        "code": "1006",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/d3d74185-6f3b-4298-ba3a-f7cad47d372c/1006.jpg"
+      },
+      {
+        "code": "1007",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/638e56e6-d9cb-4790-8226-d52974bc158e/1007.jpg"
+      },
+      {
+        "code": "1010",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/9a4bece9-3598-4534-8079-7ad67d69c1e9/1010.jpg"
+      },
+      {
+        "code": "1011",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/a6c0a00a-ecbb-43d5-a7c3-26a1b5fc7556/1011.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
+  "2000": {
+    "collection": "2000",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "2001",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/a17fd425-d084-4e4a-9e54-449be7410f86/2001.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
+  "3000": {
+    "collection": "3000",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "3005",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/87d056d6-4d7a-4c22-9e86-6e56b700b988/3005.jpg"
+      },
+      {
+        "code": "3006",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/884cb2e8-6e3d-4032-a7e5-af05fadc5b19/3006.jpg"
+      },
+      {
+        "code": "3007",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/989cd74d-fa2c-461b-934f-010923219f05/3007.jpg"
+      },
+      {
+        "code": "3010",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/bd36580a-e9f5-4da9-b82c-88e72228664f/3010.jpg"
+      },
+      {
+        "code": "3011",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/0276733e-2383-4d25-99da-dadb6c062888/3011.jpg"
+      },
+      {
+        "code": "3012",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/3ad12c77-3220-4b53-a31a-96f413d130cf/3012.jpg"
+      },
+      {
+        "code": "3014",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/7560aa52-853b-424f-b7a9-915144b9735a/3014.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
+  "500": {
+    "collection": "500",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "567",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/51afb6ad-57e5-4eb4-9f41-1626195076d1/567.jpg"
+      },
+      {
+        "code": "568",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/0b33d012-d2cf-47da-9e17-90b620874a76/568.jpg"
+      },
+      {
+        "code": "569",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/57f2a884-42fa-41b1-b82f-babef4db74e9/569%281%29.jpg"
+      },
+      {
+        "code": "570",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/de034a76-390c-4a7b-b014-8c095c7e384d/570.jpg"
+      },
+      {
+        "code": "571",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/8bee085d-0842-4205-9450-d3e80824e858/571.jpg"
+      },
+      {
+        "code": "572",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f74932f6-1451-4ddb-b326-8e820313b112/572.jpg"
+      },
+      {
+        "code": "578",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/8a22e6b8-eaad-4eb2-8872-73c6fc363133/578.jpg"
+      },
+      {
+        "code": "579",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/21d04790-0d23-4fd7-96c6-f46607518cc2/579.jpg"
+      },
+      {
+        "code": "580",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/7bb7617b-a2b6-4aef-a220-d9fef82720f8/580.jpg"
+      },
+      {
+        "code": "581",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/eb39d8aa-7bd0-48d4-8d61-daf4347e8037/581.jpg"
+      },
+      {
+        "code": "582",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/dc1f1f2d-1276-4687-baa6-c9b9ab428caf/582.jpg"
+      },
+      {
+        "code": "583",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/7f596f82-54f2-403b-a314-39ffeb57dc66/583.jpg"
+      },
+      {
+        "code": "584",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/521f176b-a4b6-4dd1-b1a9-9378a9ab6c69/584.jpg"
+      },
+      {
+        "code": "585",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/d72f3c5a-1f0e-47c0-bb19-fa7bef13ccd7/585.jpg"
+      },
+      {
+        "code": "586",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/d63331fe-fbc8-4449-899e-baa931a2fc1e/586.jpg"
+      },
+      {
+        "code": "587",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/90f05a4a-2786-4cde-963f-1b980781e445/587.jpg"
+      },
+      {
+        "code": "588",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/7a89ffb6-d9de-4fd6-ab47-ac191283ffb0/588.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
+  "600": {
+    "collection": "600",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "601",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/bf98705e-b587-4967-b4e6-39b9ec57ffb2/601.jpg"
+      },
+      {
+        "code": "602",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/75b8ff84-1dc9-477f-899f-7c132c45ba48/602.jpg"
+      },
+      {
+        "code": "606",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/e006d998-09a6-441e-b33e-e3fd481f96bf/606.jpg"
+      },
+      {
+        "code": "616",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/187ab9c1-2bf8-4589-a4ff-f5b14ace4240/616.jpg"
+      },
+      {
+        "code": "618",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/3b189dcb-980c-4cec-bce2-32152e3d23d5/618.jpg"
+      },
+      {
+        "code": "619",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/8d4bfa45-a2e9-498a-8349-44954ba5b5ae/619.jpg"
+      },
+      {
+        "code": "620",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/1badf8c5-98b0-4fe0-85ac-19c9fb31cc96/620.jpg"
+      },
+      {
+        "code": "621",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/768020e2-2ae8-42c2-9f99-23ccdc79c7c7/621.jpg"
+      },
+      {
+        "code": "622",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/3b8c4d71-1f28-4262-90da-426f6432604a/622.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
   "ACOUSTIC": {
     "collection": "ACOUSTIC",
     "application": "Roller Blinds",
@@ -745,6 +986,30 @@
       {
         "code": "MARBELLA-01",
         "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/aa5be3d0-13e9-4b89-b5f2-2cf18f3aad89/MARBELLA-01.png"
+      },
+      {
+        "code": "MARBELLA-02",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/9d386ce7-c784-4e68-9600-c3019a52e582/MARBELLA-02%282%29.jpg"
+      },
+      {
+        "code": "MARBELLA-03",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/254210c7-4791-4631-9a0d-35205595c66d/MARBELLA-03%282%29.jpg"
+      },
+      {
+        "code": "MARBELLA-04",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/c236cd0b-1160-4235-b3b5-55b8b9f7a82a/MARBELLA-04%282%29.jpg"
+      },
+      {
+        "code": "MARBELLA-05",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/2f5cfd60-5016-4fab-b01e-72f496c747de/MARBELLA-05%282%29.jpg"
+      },
+      {
+        "code": "MARBELLA-06",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/495d81cd-fecf-4dba-a987-3d8d1d0a466a/MARBELLA-06%282%29.jpg"
+      },
+      {
+        "code": "MARBELLA-07",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/012a66a3-be89-4092-a002-169f287cbeba/MARBELLA-07%282%29.jpg"
       }
     ],
     "specifications": {
@@ -860,6 +1125,51 @@
       {
         "code": "MONTANA-06",
         "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/739019d0-6837-48f3-8f8f-4492179a41d0/MONTANA-06.jpg"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
+  "NAT": {
+    "collection": "NAT",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "NAT-01",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/2c72a2a4-bf46-4b3d-924f-edd087f9d42c/NAT-01%283%29.png"
+      },
+      {
+        "code": "NAT-02",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/851e02d0-cd7e-4c70-93cf-2f5a2c08b1c8/NAT-02%283%29.png"
+      },
+      {
+        "code": "NAT-03",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/0b8a9d49-8695-49e9-8064-00c35b77377c/NAT-03%283%29.png"
+      },
+      {
+        "code": "NAT-04",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/21344839-c9f1-4a39-af70-0cd0ef6d882d/NAT-04%283%29.png"
+      },
+      {
+        "code": "NAT-05",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/415a9f50-9066-4e6a-87f7-689f4a74e9b0/NAT-05%283%29.png"
+      },
+      {
+        "code": "NAT-06",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/29b31fdf-b0ff-4ede-a46a-fa8fecb04d77/NAT-06%283%29.png"
+      },
+      {
+        "code": "NAT-07",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/9c082191-9399-4471-b4f3-79a1c456b3d5/NAT-07%283%29.png"
       }
     ],
     "specifications": {
@@ -1133,6 +1443,43 @@
       "Country of Origin": "To be confirmed"
     }
   },
+  "PURE": {
+    "collection": "PURE",
+    "application": "To be confirmed",
+    "fabrics": [
+      {
+        "code": "PURE-01",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/26634ffa-e210-48fc-ae33-d7b15bf7e233/PURE-01%283%29.png"
+      },
+      {
+        "code": "PURE-02",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/95c9a0df-f5c7-409e-8df1-0129056beee1/PURE-02%283%29.png"
+      },
+      {
+        "code": "PURE-03",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/fcd30787-8b28-4046-a77f-3dd52b23d935/PURE-03%283%29.png"
+      },
+      {
+        "code": "PURE-04",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/428c9b54-e173-472c-8ee1-9b0f0741bf4c/PURE-04%283%29.png"
+      },
+      {
+        "code": "PURE-06",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/01f46ca1-4aa4-4ec8-b095-0ea8d9077be9/PURE-06%283%29.png"
+      }
+    ],
+    "specifications": {
+      "Fabric Composition": "To be confirmed",
+      "Fabric Width": "To be confirmed",
+      "Fabric Weight": "To be confirmed",
+      "Light Transmission": "To be confirmed",
+      "Openness Factor": "To be confirmed",
+      "Thickness": "To be confirmed",
+      "Fire Retardancy": "To be confirmed",
+      "Motorisation": "To be confirmed",
+      "Country of Origin": "To be confirmed"
+    }
+  },
   "RUBY": {
     "collection": "RUBY",
     "application": "To be confirmed",
@@ -1356,8 +1703,32 @@
     "application": "To be confirmed",
     "fabrics": [
       {
+        "code": "VIGO-01",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f3f211bb-0744-40b8-98f0-fc76790b9224/VIGO-01%281%29.jpg"
+      },
+      {
         "code": "VIGO-02",
         "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/9bc8b075-5247-4513-94be-10155571a43e/VIGO-02.png"
+      },
+      {
+        "code": "VIGO-03",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/339e5c16-8ff6-4a9f-bb0d-f832bff5c526/VIGO-03%281%29.jpg"
+      },
+      {
+        "code": "VIGO-04",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/2f7a1f5f-7659-4be1-b236-278ac60b3f99/VIGO-04%281%29.jpg"
+      },
+      {
+        "code": "VIGO-05",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/867a61e6-4e8c-4bb5-a215-a43bb627fbc2/VIGO-05%281%29.jpg"
+      },
+      {
+        "code": "VIGO-06",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/3200a778-3320-4df4-973e-df409cb86083/VIGO-06%281%29.jpg"
+      },
+      {
+        "code": "VIGO-07",
+        "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/53179d0d-836f-4aab-a693-7901ef3076c8/VIGO-07%281%29.jpg"
       }
     ],
     "specifications": {

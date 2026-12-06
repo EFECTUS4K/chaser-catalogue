@@ -1,3 +1,4 @@
+
 {
     "PASSY": {
         "collection": "PASSY",
@@ -18,6 +19,39 @@
             {
                 "code": "PASSY-04",
                 "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f958563e-ec7f-4498-b137-61585ad02277/PASSY-04.png"
+            }
+        ],
+        "specifications": {
+            "Fabric Composition": "To be confirmed",
+            "Fabric Width": "To be confirmed",
+            "Fabric Weight": "To be confirmed",
+            "Light Transmission": "To be confirmed",
+            "Openness Factor": "To be confirmed",
+            "Thickness": "To be confirmed",
+            "Fire Retardancy": "To be confirmed",
+            "Motorisation": "To be confirmed",
+            "Country of Origin": "To be confirmed"
+        }
+    },
+    "TULLY": {
+        "collection": "TULLY",
+        "application": "Roller Blinds",
+        "fabrics": [
+            {
+                "code": "TULLY-01",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/03e6fb1a-6eac-45c0-b3c3-0b3749061251/TULLY-01.png"
+            },
+            {
+                "code": "TULLY-02",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/e4cd92fb-02e8-4b93-8675-a6ee8077d892/TULLY-02.png"
+            },
+            {
+                "code": "TULLY-03",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f2d5effb-e3d1-49a5-8eab-2748a521e4bc/TULLY-03.png"
+            },
+            {
+                "code": "TULLY-04",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f1fa58ae-2cab-4843-8752-53e9d60b258e/TULLY-04.png"
             }
         ],
         "specifications": {

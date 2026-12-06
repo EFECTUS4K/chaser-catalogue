@@ -6,11 +6,11 @@
     const EMAIL = "seyithanozkan@chaserblinds.com";
     const CATALOGUE_URL = "/request-catalogue";
 
-    if (window.__chaserV31) return;
-    window.__chaserV31 = true;
+    if (window.__chaserV32) return;
+    window.__chaserV32 = true;
 
     window.ChaserCatalogue = {
-        version: "3.1",
+        version: "3.2",
         status: "active"
     };
 
@@ -30,19 +30,23 @@
         const path = location.pathname.replace(/\/$/, "").toLowerCase();
         const explicit = document.querySelector("[data-chaser-collection]");
         if (explicit?.dataset.ready) return;
-        // Pilot migration: only Dortmund; existing explicit mounts still work.
-        if (!explicit && path !== "/dortmund-series") return;
-        const key = explicit ? explicit.dataset.chaserCollection.toUpperCase() : "DORTMUND";
+        // Only known collection routes with an existing catalogue mount.
+        const match = path.match(/^\/([a-z0-9-]+)-series$/);
+        if (!explicit && !match) return;
+        const key = explicit ? explicit.dataset.chaserCollection.toUpperCase() : match[1].toUpperCase();
         busy = true;
         try {
             const response = await fetch(BASE + "collections.json", {cache:"no-store"});
             if (!response.ok) throw new Error("Database HTTP " + response.status);
-            const config = (await response.json())[key];
+            const database = await response.json();
+            if (!Object.prototype.hasOwnProperty.call(database, key)) return;
+            const config = database[key];
             if (!config || !Array.isArray(config.fabrics) || !config.fabrics.length) return;
             const current = document.querySelector("[data-chaser-collection]");
             if (current?.dataset.ready) return;
             const legacy = current || document.getElementById("chaser-explorer");
             if (!legacy) return;
+            if (!current && !legacy.querySelector(".catalogue-layout")) return;
             const root = document.createElement("div");
             root.id = "chaser-explorer";
             root.dataset.chaserCollection = key;
@@ -50,9 +54,9 @@
             render(root, config);
             root.dataset.ready = "true";
             legacy.replaceWith(root);
-            console.log("CHASER V3.1 — " + key + " LOADED");
+            console.log("CHASER V3.2 — " + key + " LOADED");
         } catch (error) {
-            console.error("CHASER V3.1:", error);
+            console.error("CHASER V3.2:", error);
         } finally { busy = false; }
     }
 
@@ -460,7 +464,7 @@
         technical.appendChild(request);
     }
 
-    if (location.pathname.replace(/\/$/, "").toLowerCase() === "/dortmund-series") {
+    if (/^\/[a-z0-9-]+-series\/?$/i.test(location.pathname)) {
         if (document.readyState === "complete") setTimeout(init, 500);
         else window.addEventListener("load", () => setTimeout(init, 500), {once:true});
         setTimeout(init, 2500);

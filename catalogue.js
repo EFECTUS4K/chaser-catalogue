@@ -6,10 +6,11 @@
     const EMAIL = "seyithanozkan@chaserblinds.com";
     const CATALOGUE_URL = "/request-catalogue";
 
-    if (window.ChaserCatalogue?.version === "3.0") return;
+    if (window.__chaserV31) return;
+    window.__chaserV31 = true;
 
     window.ChaserCatalogue = {
-        version: "3.0",
+        version: "3.1",
         status: "active"
     };
 
@@ -23,43 +24,36 @@
         document.head.appendChild(link);
     }
 
+    let busy = false;
     async function init() {
-        const match = location.pathname.replace(/\/$/, "").match(/\/([a-z0-9-]+)-series$/i);
-        let root = document.querySelector("[data-chaser-collection]");
-        if (!root && !match) return;
-        if (root && root.dataset.ready) return;
-        const key = (root ? root.dataset.chaserCollection : match[1]).toUpperCase();
+        if (busy) return;
+        const path = location.pathname.replace(/\/$/, "").toLowerCase();
+        const explicit = document.querySelector("[data-chaser-collection]");
+        if (explicit?.dataset.ready) return;
+        // Pilot migration: only Dortmund; existing explicit mounts still work.
+        if (!explicit && path !== "/dortmund-series") return;
+        const key = explicit ? explicit.dataset.chaserCollection.toUpperCase() : "DORTMUND";
+        busy = true;
         try {
-            const response = await fetch(BASE + "collections.json", {cache: "no-store"});
-            if (!response.ok) throw new Error("Catalogue database unavailable");
-            const database = await response.json();
-            const config = database[key];
+            const response = await fetch(BASE + "collections.json", {cache:"no-store"});
+            if (!response.ok) throw new Error("Database HTTP " + response.status);
+            const config = (await response.json())[key];
             if (!config || !Array.isArray(config.fabrics) || !config.fabrics.length) return;
-            root = document.querySelector("[data-chaser-collection]");
-            if (root && root.dataset.ready) return;
-            if (!root) {
-                const legacy = document.getElementById("chaser-explorer");
-                if (legacy) {
-                    root = document.createElement("div");
-                    legacy.replaceWith(root);
-                } else {
-                    const main = document.querySelector("main#page, main");
-                    if (!main) return;
-                    root = document.createElement("div");
-                    main.appendChild(root);
-                }
-                root.dataset.chaserCollection = key;
-            }
-            root.dataset.ready = "loading";
+            const current = document.querySelector("[data-chaser-collection]");
+            if (current?.dataset.ready) return;
+            const legacy = current || document.getElementById("chaser-explorer");
+            if (!legacy) return;
+            const root = document.createElement("div");
             root.id = "chaser-explorer";
+            root.dataset.chaserCollection = key;
             loadCSS();
             render(root, config);
             root.dataset.ready = "true";
-            console.log("CHASER BLINDS — " + key + " LOADED");
+            legacy.replaceWith(root);
+            console.log("CHASER V3.1 — " + key + " LOADED");
         } catch (error) {
-            if (root && root.dataset.ready === "loading") delete root.dataset.ready;
-            console.error("CHASER CATALOGUE:", error);
-        }
+            console.error("CHASER V3.1:", error);
+        } finally { busy = false; }
     }
 
     function render(root, config) {
@@ -466,7 +460,11 @@
         technical.appendChild(request);
     }
 
-    if (document.readyState === "loading") {
+    if (location.pathname.replace(/\/$/, "").toLowerCase() === "/dortmund-series") {
+        if (document.readyState === "complete") setTimeout(init, 500);
+        else window.addEventListener("load", () => setTimeout(init, 500), {once:true});
+        setTimeout(init, 2500);
+    } else if (document.readyState === "loading") {
         document.addEventListener("DOMContentLoaded", init, { once: true });
     } else {
         init();

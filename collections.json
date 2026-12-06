@@ -1,0 +1,35 @@
+{
+    "PASSY": {
+        "collection": "PASSY",
+        "application": "Roller Blinds",
+        "fabrics": [
+            {
+                "code": "PASSY-01",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/a2bc8713-86a5-4390-8c70-39ecff96686a/PASSY-01.png"
+            },
+            {
+                "code": "PASSY-02",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/33d97e1a-7755-4661-b19c-7b5ed7146373/PASSY-02.png"
+            },
+            {
+                "code": "PASSY-03",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/df796e08-4407-45b1-971b-d783182d7dc9/PASSY-03.png"
+            },
+            {
+                "code": "PASSY-04",
+                "image": "https://images.squarespace-cdn.com/content/6ac98a78b8b64c51663fb860/f958563e-ec7f-4498-b137-61585ad02277/PASSY-04.png"
+            }
+        ],
+        "specifications": {
+            "Fabric Composition": "To be confirmed",
+            "Fabric Width": "To be confirmed",
+            "Fabric Weight": "To be confirmed",
+            "Light Transmission": "To be confirmed",
+            "Openness Factor": "To be confirmed",
+            "Thickness": "To be confirmed",
+            "Fire Retardancy": "To be confirmed",
+            "Motorisation": "To be confirmed",
+            "Country of Origin": "To be confirmed"
+        }
+    }
+}

@@ -6,8 +6,10 @@
     const EMAIL = "seyithanozkan@chaserblinds.com";
     const CATALOGUE_URL = "/request-catalogue";
 
+    if (window.ChaserCatalogue?.version === "3.0") return;
+
     window.ChaserCatalogue = {
-        version: "2.0",
+        version: "3.0",
         status: "active"
     };
 
@@ -22,49 +24,40 @@
     }
 
     async function init() {
-
-        const root = document.querySelector(
-            "[data-chaser-collection]"
-        );
-
-        if (!root || root.dataset.ready) return;
-
-        root.dataset.ready = "loading";
-        root.id = "chaser-explorer";
-        root.textContent = "Loading collection...";
-
-        loadCSS();
-
+        const match = location.pathname.replace(/\/$/, "").match(/\/([a-z0-9-]+)-series$/i);
+        let root = document.querySelector("[data-chaser-collection]");
+        if (!root && !match) return;
+        if (root && root.dataset.ready) return;
+        const key = (root ? root.dataset.chaserCollection : match[1]).toUpperCase();
         try {
-
-            const response = await fetch(
-                BASE + "collections.json",
-                { cache: "no-store" }
-            );
-
-            if (!response.ok) {
-                throw new Error("Catalogue database unavailable");
-            }
-
+            const response = await fetch(BASE + "collections.json", {cache: "no-store"});
+            if (!response.ok) throw new Error("Catalogue database unavailable");
             const database = await response.json();
-            const key = root.dataset.chaserCollection.toUpperCase();
             const config = database[key];
-
-            if (!config || !config.fabrics || !config.fabrics.length) {
-                throw new Error("Collection not found: " + key);
+            if (!config || !Array.isArray(config.fabrics) || !config.fabrics.length) return;
+            root = document.querySelector("[data-chaser-collection]");
+            if (root && root.dataset.ready) return;
+            if (!root) {
+                const legacy = document.getElementById("chaser-explorer");
+                if (legacy) {
+                    root = document.createElement("div");
+                    legacy.replaceWith(root);
+                } else {
+                    const main = document.querySelector("main#page, main");
+                    if (!main) return;
+                    root = document.createElement("div");
+                    main.appendChild(root);
+                }
+                root.dataset.chaserCollection = key;
             }
-
+            root.dataset.ready = "loading";
+            root.id = "chaser-explorer";
+            loadCSS();
             render(root, config);
             root.dataset.ready = "true";
-
             console.log("CHASER BLINDS — " + key + " LOADED");
-
         } catch (error) {
-
-            root.textContent =
-                "The collection is temporarily unavailable. Please try again.";
-
-            delete root.dataset.ready;
+            if (root && root.dataset.ready === "loading") delete root.dataset.ready;
             console.error("CHASER CATALOGUE:", error);
         }
     }

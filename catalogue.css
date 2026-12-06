@@ -1,0 +1,343 @@
+
+#chaser-explorer {
+    max-width: 1600px;
+    width: 100%;
+    margin: 40px auto;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+#chaser-explorer .catalogue-layout {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 60px;
+    align-items: start;
+}
+
+#chaser-explorer .brand {
+    font-size: 13px;
+    letter-spacing: 3px;
+    opacity: .6;
+}
+
+#chaser-explorer .collection {
+    font-size: 42px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 12px 0;
+}
+
+#chaser-explorer .zoom-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+#chaser-explorer .main-photo {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    display: block;
+    transition: transform .3s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+    #chaser-explorer .zoom-container:hover .main-photo {
+        transform: scale(2);
+    }
+}
+
+#chaser-explorer .zoom-icon {
+    position: absolute;
+    bottom: 18px;
+    right: 18px;
+    background: rgba(0,0,0,.65);
+    color: white;
+    border: 0;
+    border-radius: 5px;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+#chaser-explorer .swatches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 25px 0;
+}
+
+#chaser-explorer .swatch {
+    border: 0;
+    background: transparent;
+    padding: 4px;
+    cursor: pointer;
+    color: inherit;
+}
+
+#chaser-explorer .swatch img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    transition: transform .2s;
+}
+
+#chaser-explorer .swatch:hover img {
+    transform: scale(1.06);
+}
+
+#chaser-explorer .swatch.active img {
+    outline: 2px solid #a58a61;
+    outline-offset: 4px;
+}
+
+#chaser-explorer .swatch span {
+    display: block;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+#chaser-explorer .details {
+    border-top: 1px solid #bbb;
+    padding: 20px 0;
+    font-size: 17px;
+    line-height: 2;
+}
+
+#chaser-explorer .sample,
+#chaser-explorer .compare-request {
+    display: block;
+    background: #222;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 14px;
+    border-radius: 4px;
+    transition: background .3s;
+}
+
+#chaser-explorer .sample:hover,
+#chaser-explorer .compare-request:hover {
+    background: #a58a61;
+}
+
+#chaser-explorer .compare-toggle {
+    width: 100%;
+    margin-top: 12px;
+    padding: 17px;
+    background: transparent;
+    border: 1px solid #222;
+    border-radius: 4px;
+    color: #222;
+    letter-spacing: 2px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+#chaser-explorer .compare-toggle:hover {
+    background: #222;
+    color: white;
+}
+
+#chaser-explorer .technical-panel {
+    margin-top: 25px;
+    border-top: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+}
+
+#chaser-explorer .technical-panel summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+    cursor: pointer;
+    font-size: 14px;
+    letter-spacing: 2px;
+    list-style: none;
+}
+
+#chaser-explorer .technical-panel summary::-webkit-details-marker {
+    display: none;
+}
+
+#chaser-explorer .technical-panel summary::after {
+    content: "+";
+    font-size: 24px;
+}
+
+#chaser-explorer .technical-panel[open] summary::after {
+    content: "−";
+}
+
+#chaser-explorer .technical-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 14px 12px;
+    font-size: 13px;
+}
+
+#chaser-explorer .technical-row:nth-child(odd) {
+    background: rgba(128,128,128,.08);
+}
+
+#chaser-explorer .technical-value {
+    text-align: right;
+}
+
+#chaser-explorer .technical-note {
+    font-size: 11px;
+    opacity: .65;
+    margin: 18px 0;
+}
+
+#chaser-explorer .technical-request {
+    display: block;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    color: inherit;
+    text-decoration: none;
+    text-align: center;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+#chaser-explorer .compare-panel {
+    margin-top: 60px;
+    padding: 40px 0;
+    border-top: 1px solid #bbb;
+}
+
+#chaser-explorer .compare-heading {
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+#chaser-explorer .compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 30px;
+}
+
+#chaser-explorer .compare-item select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #bbb;
+    background: white;
+    color: #222;
+    border-radius: 4px;
+}
+
+#chaser-explorer .compare-item img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+#chaser-explorer .compare-code {
+    text-align: center;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+#chaser-explorer .compare-request {
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+#chaser-explorer [hidden],
+.chaser-lightbox[hidden] {
+    display: none !important;
+}
+
+.chaser-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: rgba(0,0,0,.96);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chaser-lightbox img {
+    max-width: 85vw;
+    max-height: 82vh;
+    object-fit: contain;
+}
+
+.chaser-lightbox button {
+    position: absolute;
+    border: 0;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    color: white;
+    background: rgba(255,255,255,.15);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.chaser-lightbox .close {
+    top: 25px;
+    right: 25px;
+}
+
+.chaser-lightbox .prev {
+    left: 15px;
+}
+
+.chaser-lightbox .next {
+    right: 15px;
+}
+
+.chaser-lightbox .image-code {
+    position: absolute;
+    bottom: 4%;
+    color: white;
+    letter-spacing: 3px;
+}
+
+@media (max-width: 768px) {
+    #chaser-explorer .catalogue-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #chaser-explorer .collection {
+        font-size: 28px;
+    }
+
+    #chaser-explorer .swatch img {
+        width: 55px;
+        height: 55px;
+    }
+
+    #chaser-explorer .compare-grid {
+        gap: 12px;
+    }
+
+    #chaser-explorer .compare-item select {
+        font-size: 12px;
+        padding: 10px 5px;
+    }
+
+    #chaser-explorer .compare-code {
+        font-size: 13px;
+    }
+
+    .chaser-lightbox img {
+        max-width: 92vw;
+        max-height: 75vh;
+    }
+}

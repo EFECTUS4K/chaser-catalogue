@@ -6,11 +6,11 @@
     const EMAIL = "seyithanozkan@chaserblinds.com";
     const CATALOGUE_URL = "/request-catalogue";
 
-    if (window.__chaserV32) return;
-    window.__chaserV32 = true;
+    if (window.__chaserV33) return;
+    window.__chaserV33 = true;
 
     window.ChaserCatalogue = {
-        version: "3.2",
+        version: "3.3",
         status: "active"
     };
 
@@ -45,18 +45,34 @@
             const current = document.querySelector("[data-chaser-collection]");
             if (current?.dataset.ready) return;
             const legacy = current || document.getElementById("chaser-explorer");
-            if (!legacy) return;
-            if (!current && !legacy.querySelector(".catalogue-layout")) return;
+            let grid = null;
+            if (!legacy) {
+                // Pilot: only the inspected CANNES page, never other sections.
+                if (path !== "/cannes-series" || key !== "CANNES") return;
+                const sections = document.querySelectorAll("main section[data-section-id]");
+                if (sections.length !== 1) return;
+                const grids = sections[0].querySelectorAll(".content-wrapper .fluid-engine");
+                if (grids.length !== 1) return;
+                grid = grids[0];
+                if (grid.querySelectorAll("img").length !== 6 || config.fabrics.length !== 6 || !grid.innerText.includes("Product Details")) return;
+            }
+            if (legacy && !current && !legacy.querySelector(".catalogue-layout")) return;
             const root = document.createElement("div");
             root.id = "chaser-explorer";
             root.dataset.chaserCollection = key;
             loadCSS();
             render(root, config);
             root.dataset.ready = "true";
-            legacy.replaceWith(root);
-            console.log("CHASER V3.2 — " + key + " LOADED");
+            if (legacy) {
+                legacy.replaceWith(root);
+            } else {
+                // Keep original blocks in the DOM; hide only after rendering.
+                grid.insertAdjacentElement("afterend", root);
+                grid.style.setProperty("display", "none", "important");
+            }
+            console.log("CHASER V3.3 — " + key + " LOADED");
         } catch (error) {
-            console.error("CHASER V3.2:", error);
+            console.error("CHASER V3.3:", error);
         } finally { busy = false; }
     }
 
